@@ -44,4 +44,4 @@ Built under timed exam specifications with previous coursework as reference.
 
 ## Build Instructions
 Build circuits as specified in Inputs and Outputs (`SW1`, `SW2`, and Breadboard LED) on a breadboard. 
-Open Embedded_Lab_RTOS.atsln in Microchip Studio 7, connect the SAM4L8 Xplained Pro via EDBG USB, and build/flash.
+Open dishwasher-fsm.atsln in Microchip Studio 7, connect the SAM4L8 Xplained Pro via EDBG USB, and build/flash.
